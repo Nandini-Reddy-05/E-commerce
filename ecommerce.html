@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍔 Food Store</h1>
+    <div class="cart-info">
+        🛒 Cart: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<div class="categories">
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Fast Food')">Fast Food</button>
+    <button onclick="filterProducts('Fruits')">Fruits</button>
+    <button onclick="filterProducts('Drinks')">Drinks</button>
+</div>
+
+<div id="products" class="product-grid"></div>
+
+<h2>Your Cart</h2>
+<div id="cart"></div>
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<script src="script.js"></script>
+</body>
+</html>
